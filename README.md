@@ -24,9 +24,6 @@ The calculations use the application's bundled/local astronomical resources and 
 
 This repository distributes the Windows installer; it does not contain the application source code. For release notes and future versions, use the [Releases page](https://github.com/samosyla-sudo/Celestial-Navigation-Downloads/releases).
 
-## Important navigation note
-
-This application is a planning, learning, and calculation aid. Do not rely on it as the sole means of navigation or as a substitute for a properly corrected nautical almanac, verified observations, operational procedures, or independent position checks. Confirm critical navigation results with appropriate equipment and authoritative references.
 
 ---
 
@@ -54,7 +51,4 @@ This application is a planning, learning, and calculation aid. Do not rely on it
 
 هذا المستودع مخصص لتوزيع مُثبّت Windows، ولا يحتوي على الشيفرة المصدرية للتطبيق. تجد الإصدارات ومعلوماتها في [صفحة الإصدارات](https://github.com/samosyla-sudo/Celestial-Navigation-Downloads/releases).
 
-## تنبيه ملاحي مهم
-
-البرنامج أداة مساعدة للتخطيط والتعلّم والحساب، ولا ينبغي الاعتماد عليه بوصفه وسيلة الملاحة الوحيدة أو بديلًا عن التقويم البحري المصحح والرصد المتحقق منه والإجراءات التشغيلية والفحص المستقل للموقع. تحقّق من النتائج الملاحية المهمة باستخدام معدات ومراجع موثوقة مناسبة.
-
+##
